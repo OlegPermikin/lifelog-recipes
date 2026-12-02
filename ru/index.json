@@ -1,0 +1,492 @@
+{
+ "version": 1,
+ "lang": "ru",
+ "updated": "2026-12-02",
+ "recipes": [
+  {
+   "id": "befstroganov",
+   "title": "Бефстроганов",
+   "category": "горячее",
+   "servings": 4,
+   "time": "35 минут",
+   "kcal": 433,
+   "file": "befstroganov.md"
+  },
+  {
+   "id": "bibimbap",
+   "title": "Бибимбап",
+   "category": "особое",
+   "servings": 2,
+   "time": "45 минут",
+   "kcal": 751,
+   "file": "bibimbap.md"
+  },
+  {
+   "id": "borsch",
+   "title": "Борщ",
+   "category": "суп",
+   "servings": 6,
+   "time": "2 ч 30 мин (из них активно ~40 мин)",
+   "kcal": 310,
+   "file": "borsch.md"
+  },
+  {
+   "id": "vinegret",
+   "title": "Винегрет",
+   "category": "гарнир/салат",
+   "servings": 6,
+   "time": "1 час (из них активно ~20 мин)",
+   "kcal": 175,
+   "file": "vinegret.md"
+  },
+  {
+   "id": "gorohovyy-sup-s-kuritsey",
+   "title": "Гороховый суп с курицей",
+   "category": "суп",
+   "servings": 6,
+   "time": "1 час 15 минут (+ замачивание по желанию)",
+   "kcal": 325,
+   "file": "gorohovyy-sup-s-kuritsey.md"
+  },
+  {
+   "id": "grecheskiy-salat",
+   "title": "Греческий салат",
+   "category": "гарнир/салат",
+   "servings": 2,
+   "time": "15 минут",
+   "kcal": 316,
+   "file": "grecheskiy-salat.md"
+  },
+  {
+   "id": "grechka-na-garnir",
+   "title": "Гречка на гарнир",
+   "category": "гарнир/салат",
+   "servings": 6,
+   "time": "25 минут",
+   "kcal": 190,
+   "file": "grechka-na-garnir.md"
+  },
+  {
+   "id": "grechka-s-gribami",
+   "title": "Гречка с грибами",
+   "category": "гарнир/салат",
+   "servings": 4,
+   "time": "30 минут",
+   "kcal": 285,
+   "file": "grechka-s-gribami.md"
+  },
+  {
+   "id": "gulyash-iz-govyadiny",
+   "title": "Гуляш из говядины",
+   "category": "горячее",
+   "servings": 6,
+   "time": "2 часа (из них активно ~30 мин)",
+   "kcal": 361,
+   "file": "gulyash-iz-govyadiny.md"
+  },
+  {
+   "id": "domashnyaya-granola",
+   "title": "Домашняя гранола",
+   "category": "завтрак",
+   "servings": 10,
+   "time": "40 минут",
+   "kcal": 420,
+   "file": "domashnyaya-granola.md"
+  },
+  {
+   "id": "imam-bayaldy",
+   "title": "Имам Баялды",
+   "category": "овощное",
+   "servings": 1,
+   "kcal": 554,
+   "file": "imam-bayaldy.md"
+  },
+  {
+   "id": "kurinye-kotlety-s-kabachkom",
+   "title": "Куриные котлеты с кабачком",
+   "category": "горячее",
+   "servings": 4,
+   "time": "50 минут (активно ~25 мин)",
+   "kcal": 315,
+   "file": "kurinye-kotlety-s-kabachkom.md"
+  },
+  {
+   "id": "kurinye-frikadelki-v-syrnom-souse-s-makaronami",
+   "title": "Куриные фрикадельки в сырном соусе с макаронами",
+   "category": "горячее",
+   "servings": 4,
+   "time": "50 минут",
+   "kcal": 761,
+   "file": "kurinye-frikadelki-v-syrnom-souse-s-makaronami.md"
+  },
+  {
+   "id": "kurinyy-bulon-grudka",
+   "title": "Куриный бульон (грудка)",
+   "category": "заготовка",
+   "servings": 1,
+   "file": "kurinyy-bulon-grudka.md"
+  },
+  {
+   "id": "kurinyy-meksikanskiy-sup-s-farshem-i-kukuruzoy",
+   "title": "Куриный мексиканский суп с фаршем и кукурузой",
+   "category": "суп",
+   "servings": 5,
+   "kcal": 417,
+   "file": "kurinyy-meksikanskiy-sup-s-farshem-i-kukuruzoy.md"
+  },
+  {
+   "id": "kurinyy-sup-s-lapshoy",
+   "title": "Куриный суп с лапшой",
+   "category": "суп",
+   "servings": 4,
+   "time": "50 минут",
+   "kcal": 301,
+   "file": "kurinyy-sup-s-lapshoy.md"
+  },
+  {
+   "id": "kuritsa-v-slivochno-gribnom-souse",
+   "title": "Курица в сливочно-грибном соусе",
+   "category": "горячее",
+   "servings": 4,
+   "time": "30 минут",
+   "kcal": 388,
+   "file": "kuritsa-v-slivochno-gribnom-souse.md"
+  },
+  {
+   "id": "kuritsa-v-tomatno-smetannom-souse-s-bulgurom",
+   "title": "Курица в томатно-сметанном соусе с булгуром",
+   "category": "горячее",
+   "servings": 4,
+   "time": "45 минут",
+   "kcal": 541,
+   "file": "kuritsa-v-tomatno-smetannom-souse-s-bulgurom.md"
+  },
+  {
+   "id": "kuritsa-teriyaki-s-risom-i-ovoschami",
+   "title": "Курица терияки с рисом и овощами",
+   "category": "горячее",
+   "servings": 4,
+   "time": "40 минут",
+   "kcal": 528,
+   "file": "kuritsa-teriyaki-s-risom-i-ovoschami.md"
+  },
+  {
+   "id": "kuritsa-tikka-masala",
+   "title": "Курица тикка масала",
+   "category": "особое",
+   "servings": 4,
+   "time": "45 минут + маринование от 1 часа",
+   "kcal": 422,
+   "file": "kuritsa-tikka-masala.md"
+  },
+  {
+   "id": "lazanya-boloneze",
+   "title": "Лазанья болоньезе",
+   "category": "горячее",
+   "servings": 6,
+   "time": "2 часа (из них активно ~45 мин)",
+   "kcal": 679,
+   "file": "lazanya-boloneze.md"
+  },
+  {
+   "id": "lenivaya-ovsyanka-s-yagodami",
+   "title": "Ленивая овсянка с ягодами",
+   "category": "завтрак",
+   "servings": 1,
+   "time": "5 минут вечером + ночь в холодильнике",
+   "kcal": 504,
+   "file": "lenivaya-ovsyanka-s-yagodami.md"
+  },
+  {
+   "id": "lohikeytto-finskiy-sup-s-lososem",
+   "title": "Лохикейтто (финский суп с лососем)",
+   "category": "суп",
+   "servings": 4,
+   "time": "35 минут",
+   "kcal": 427,
+   "file": "lohikeytto-finskiy-sup-s-lososem.md"
+  },
+  {
+   "id": "minestrone",
+   "title": "Минестроне",
+   "category": "суп",
+   "servings": 4,
+   "time": "50 минут",
+   "kcal": 345,
+   "file": "minestrone.md"
+  },
+  {
+   "id": "oladi-s-kabachkom-sladkie",
+   "title": "Оладьи с кабачком (Сладкие)",
+   "category": "завтрак",
+   "servings": 3,
+   "kcal": 296,
+   "file": "oladi-s-kabachkom-sladkie.md"
+  },
+  {
+   "id": "pad-tay-s-krevetkami",
+   "title": "Пад тай с креветками",
+   "category": "особое",
+   "servings": 2,
+   "time": "30 минут",
+   "kcal": 886,
+   "file": "pad-tay-s-krevetkami.md"
+  },
+  {
+   "id": "pasta-karbonara",
+   "title": "Паста карбонара",
+   "category": "горячее",
+   "servings": 2,
+   "time": "20 минут",
+   "kcal": 699,
+   "file": "pasta-karbonara.md"
+  },
+  {
+   "id": "pastushiy-pirog-kartofelnaya-zapekanka-s-farshem",
+   "title": "Пастуший пирог (картофельная запеканка с фаршем)",
+   "category": "горячее",
+   "servings": 4,
+   "time": "1 час 15 минут",
+   "kcal": 669,
+   "file": "pastushiy-pirog-kartofelnaya-zapekanka-s-farshem.md"
+  },
+  {
+   "id": "plov-s-baraninoy",
+   "title": "Плов с бараниной",
+   "category": "горячее",
+   "servings": 8,
+   "time": "2 часа (из них активно ~45 мин)",
+   "kcal": 556,
+   "file": "plov-s-baraninoy.md"
+  },
+  {
+   "id": "plov-s-kuritsey",
+   "title": "Плов с курицей",
+   "category": "горячее",
+   "servings": 4,
+   "time": "1 час 10 минут (активно ~30 мин)",
+   "kcal": 592,
+   "file": "plov-s-kuritsey.md"
+  },
+  {
+   "id": "ratatuy",
+   "title": "Рататуй",
+   "category": "овощное",
+   "servings": 4,
+   "kcal": 395,
+   "file": "ratatuy.md"
+  },
+  {
+   "id": "ris-dlya-karri",
+   "title": "Рис для карри",
+   "category": "гарнир/салат",
+   "servings": 3,
+   "kcal": 206,
+   "file": "ris-dlya-karri.md"
+  },
+  {
+   "id": "svinaya-vyrezka-s-yablokami-i-gorchitsey",
+   "title": "Свиная вырезка с яблоками и горчицей",
+   "category": "горячее",
+   "servings": 4,
+   "time": "45 минут",
+   "kcal": 350,
+   "file": "svinaya-vyrezka-s-yablokami-i-gorchitsey.md"
+  },
+  {
+   "id": "syrniki",
+   "title": "Сырники",
+   "category": "завтрак",
+   "servings": 4,
+   "time": "30 минут",
+   "kcal": 390,
+   "file": "syrniki.md"
+  },
+  {
+   "id": "tabule",
+   "title": "Табуле",
+   "category": "гарнир/салат",
+   "servings": 3,
+   "time": "25 минут",
+   "kcal": 230,
+   "file": "tabule.md"
+  },
+  {
+   "id": "tvorozhnaya-zapekanka",
+   "title": "Творожная запеканка",
+   "category": "завтрак",
+   "servings": 4,
+   "time": "1 час (из них активно 15 мин)",
+   "kcal": 480,
+   "file": "tvorozhnaya-zapekanka.md"
+  },
+  {
+   "id": "tefteli-iz-indeyki-v-tomatnom-souse",
+   "title": "Тефтели из индейки в томатном соусе",
+   "category": "горячее",
+   "servings": 4,
+   "time": "50 минут",
+   "kcal": 400,
+   "file": "tefteli-iz-indeyki-v-tomatnom-souse.md"
+  },
+  {
+   "id": "tom-yam-s-krevetkami",
+   "title": "Том ям с креветками",
+   "category": "особое",
+   "servings": 2,
+   "time": "25 минут",
+   "kcal": 407,
+   "file": "tom-yam-s-krevetkami.md"
+  },
+  {
+   "id": "tost-s-avokado-i-yaytsom-pashot",
+   "title": "Тост с авокадо и яйцом пашот",
+   "category": "завтрак",
+   "servings": 1,
+   "time": "15 минут",
+   "kcal": 446,
+   "file": "tost-s-avokado-i-yaytsom-pashot.md"
+  },
+  {
+   "id": "treska-po-sredizemnomorski",
+   "title": "Треска по-средиземноморски",
+   "category": "горячее",
+   "servings": 2,
+   "time": "30 минут",
+   "kcal": 307,
+   "file": "treska-po-sredizemnomorski.md"
+  },
+  {
+   "id": "tykvennyy-krem-sup",
+   "title": "Тыквенный крем-суп",
+   "category": "суп",
+   "servings": 4,
+   "time": "45 минут",
+   "kcal": 303,
+   "file": "tykvennyy-krem-sup.md"
+  },
+  {
+   "id": "farshirovannye-pertsy",
+   "title": "Фаршированные перцы",
+   "category": "горячее",
+   "servings": 4,
+   "time": "1 час 15 минут",
+   "kcal": 502,
+   "file": "farshirovannye-pertsy.md"
+  },
+  {
+   "id": "frittata-s-vetchinoy-i-syrom",
+   "title": "Фриттата с ветчиной и сыром",
+   "category": "завтрак",
+   "servings": 4,
+   "time": "40 минут",
+   "kcal": 390,
+   "file": "frittata-s-vetchinoy-i-syrom.md"
+  },
+  {
+   "id": "frittata-so-shpinatom-i-fetoy",
+   "title": "Фриттата со шпинатом и фетой",
+   "category": "завтрак",
+   "servings": 2,
+   "time": "25 минут",
+   "kcal": 392,
+   "file": "frittata-so-shpinatom-i-fetoy.md"
+  },
+  {
+   "id": "harcho",
+   "title": "Харчо",
+   "category": "суп",
+   "servings": 6,
+   "time": "2 часа (из них активно ~30 мин)",
+   "kcal": 308,
+   "file": "harcho.md"
+  },
+  {
+   "id": "humus",
+   "title": "Хумус",
+   "category": "перекус",
+   "servings": 4,
+   "time": "10 минут",
+   "kcal": 226,
+   "file": "humus.md"
+  },
+  {
+   "id": "chana-masala-nut",
+   "title": "Чана масала (нут)",
+   "category": "особое",
+   "servings": 4,
+   "time": "35 минут",
+   "kcal": 256,
+   "file": "chana-masala-nut.md"
+  },
+  {
+   "id": "chechevichnyy-sup-pyure",
+   "title": "Чечевичный суп-пюре",
+   "category": "суп",
+   "servings": 4,
+   "time": "35 минут",
+   "kcal": 255,
+   "file": "chechevichnyy-sup-pyure.md"
+  },
+  {
+   "id": "shakshuka",
+   "title": "Шакшука",
+   "category": "завтрак",
+   "servings": 2,
+   "time": "30 минут",
+   "kcal": 390,
+   "file": "shakshuka.md"
+  },
+  {
+   "id": "shoyu-ramen-s-kuritsey",
+   "title": "Шою рамен с курицей",
+   "category": "особое",
+   "servings": 2,
+   "time": "50 минут (+ маринование яиц от 4 часов)",
+   "kcal": 780,
+   "file": "shoyu-ramen-s-kuritsey.md"
+  },
+  {
+   "id": "schi-s-kvashenoy-kapustoy-na-kuritse",
+   "title": "Щи с квашеной капустой на курице",
+   "category": "суп",
+   "servings": 6,
+   "time": "1 час 15 минут",
+   "kcal": 265,
+   "file": "schi-s-kvashenoy-kapustoy-na-kuritse.md"
+  },
+  {
+   "id": "energeticheskie-shariki",
+   "title": "Энергетические шарики",
+   "category": "перекус",
+   "servings": 6,
+   "time": "15 минут + 30 минут в холодильнике",
+   "kcal": 233,
+   "file": "energeticheskie-shariki.md"
+  },
+  {
+   "id": "yaichnye-maffiny-s-ovoschami",
+   "title": "Яичные маффины с овощами",
+   "category": "завтрак",
+   "servings": 4,
+   "time": "35 минут",
+   "kcal": 372,
+   "file": "yaichnye-maffiny-s-ovoschami.md"
+  },
+  {
+   "id": "yaponskoe-karri-kare-raysu",
+   "title": "Японское карри (Каре Райсу)",
+   "category": "особое",
+   "servings": 4,
+   "kcal": 462,
+   "file": "yaponskoe-karri-kare-raysu.md"
+  },
+  {
+   "id": "yaponskoe-ru",
+   "title": "Японское ру",
+   "category": "заготовка",
+   "servings": 1,
+   "file": "yaponskoe-ru.md"
+  }
+ ]
+}
